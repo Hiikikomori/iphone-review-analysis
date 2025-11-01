@@ -1,0 +1,16 @@
+*Wymagania*
+
+Python (wersja 3.8 lub nowsza)
+
+Biblioteki:
+Możesz je zainstalować, wpisując w konsoli:
+
+pip install streamlit pandas nltk textblob wordcloud matplotlib
+
+
+(jeśli nie masz pip, zainstaluj go wcześniej)
+1.Plik "iphone"(dane) razem z plikiem "app"(kod) przenosimy do jednego folderu
+2.W tym folderze klikamy (shift + prawy przycisk myszy) i odpalamy konsolke
+3.W konsolce wpisujemy kod: "streamlit run app.py"
+4.W aplikacji webowej wpisujemy interesujacy nas produkt np "iPhone 12" lub tez "iPhone 14"
+5.Gotowe!!!
